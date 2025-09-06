@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename compilation unit &apos;day7.jhfgi.java&apos; to &apos;FindMultipleDuplicatesinArray.java&apos;&#x0D;&#x0A;- Original project: &apos;JavaProgramming&apos;&#x0D;&#x0A;- Original element: &apos;day7.jhfgi.java&apos;&#x0D;&#x0A;- Renamed element: &apos;day7.FindMultipleDuplicatesinArray.java&apos;" description="Rename compilation unit &apos;jhfgi.java&apos;" flags="2" id="org.eclipse.jdt.ui.rename.compilationunit" input="/src&lt;day7{jhfgi.java" name="FindMultipleDuplicatesinArray.java" references="false" stamp="1739199176432" version="1.0"/>
+</session>

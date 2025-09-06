@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<launchConfiguration type="org.testng.eclipse.launchconfig">
+    <stringAttribute key="org.eclipse.jdt.launching.CLASSPATH_PROVIDER" value="org.eclipse.m2e.launchconfig.classpathProvider"/>
+    <stringAttribute key="org.eclipse.jdt.launching.MAIN_TYPE" value="org.testng.remote.RemoteTestNG"/>
+    <stringAttribute key="org.eclipse.jdt.launching.PROJECT_ATTR" value="ComprehensiveHybrid"/>
+    <stringAttribute key="org.eclipse.jdt.launching.SOURCE_PATH_PROVIDER" value="org.eclipse.m2e.launchconfig.sourcepathProvider"/>
+    <mapAttribute key="org.testng.eclipse.ALL_CLASS_METHODS"/>
+    <listAttribute key="org.testng.eclipse.CLASS_TEST_LIST">
+        <listEntry value="reusable.Browser"/>
+        <listEntry value="runner.TideLiveChatPageTest"/>
+        <listEntry value="reusable.GetDate"/>
+        <listEntry value="utilities.ConfigData"/>
+        <listEntry value="pageObjects.TideCoupnAndRewadPage"/>
+        <listEntry value="pageObjects.TideSearchPage"/>
+        <listEntry value="pageUi.TideLiveChatUi"/>
+        <listEntry value="runner.TideNewLaunchTest"/>
+        <listEntry value="pageObjects.TideCommitmentPage"/>
+        <listEntry value="pageObjects.TideNewLaunchesPage"/>
+        <listEntry value="runner.TideSearchFunctionTest"/>
+        <listEntry value="pageUi.TideNewLaunchesUi"/>
+        <listEntry value="pageUi.TideProductsTypeUI"/>
+        <listEntry value="pageObjects.TideShopProductsPage"/>
+        <listEntry value="pageUi.TideInoAbtWashUi"/>
+        <listEntry value="runner.TideInoWashPageTest"/>
+        <listEntry value="pageObjects.TideLiveChatPage"/>
+        <listEntry value="pageUi.TideTermsConUi"/>
+        <listEntry value="utilities.ExcelData"/>
+        <listEntry value="pageObjects.TideInfoAbtWashPage"/>
+        <listEntry value="reusable.BaseClass"/>
+        <listEntry value="pageUi.TideCommitmentUi"/>
+        <listEntry value="runner.TideCommitmentTest"/>
+        <listEntry value="runner.TideProductsPageTest"/>
+        <listEntry value="pageUi.TidearticlesUi"/>
+        <listEntry value="utilities.Screenshots"/>
+        <listEntry value="reusable.Helper"/>
+        <listEntry value="pageObjects.TideTermsConPage"/>
+        <listEntry value="pageUi.TideCoupsAndRewardUI"/>
+        <listEntry value="runner.TideTandCTest"/>
+        <listEntry value="pageObjects.TideArticlePage"/>
+        <listEntry value="pageUi.TideSearchUi"/>
+        <listEntry value="utilities.GetExtentReports"/>
+        <listEntry value="utilities.FinalVariables"/>
+        <listEntry value="runner.TideCoupnAndrRewardTest"/>
+        <listEntry value="runner.TideProductTypeTest"/>
+        <listEntry value="pageObjects.TideProductsTypePage"/>
+        <listEntry value="pageUi.TideHomePageUi"/>
+        <listEntry value="pageUi.TideShopProductsUi"/>
+        <listEntry value="runner.TideArticleTest"/>
+    </listAttribute>
+    <listAttribute key="org.testng.eclipse.METHOD_TEST_LIST"/>
+    <listAttribute key="org.testng.eclipse.PACKAGE_TEST_LIST"/>
+    <stringAttribute key="org.testng.eclipse.PRE_DEFINED_LISTENERS" value=""/>
+    <intAttribute key="org.testng.eclipse.TYPE" value="1"/>
+</launchConfiguration>

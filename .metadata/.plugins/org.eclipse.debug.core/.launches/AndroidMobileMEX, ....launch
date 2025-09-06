@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<launchConfiguration type="org.testng.eclipse.launchconfig">
+    <stringAttribute key="org.eclipse.jdt.launching.CLASSPATH_PROVIDER" value="org.eclipse.m2e.launchconfig.classpathProvider"/>
+    <stringAttribute key="org.eclipse.jdt.launching.MAIN_TYPE" value="org.testng.remote.RemoteTestNG"/>
+    <stringAttribute key="org.eclipse.jdt.launching.PROJECT_ATTR" value="Pluto"/>
+    <stringAttribute key="org.eclipse.jdt.launching.SOURCE_PATH_PROVIDER" value="org.eclipse.m2e.launchconfig.sourcepathProvider"/>
+    <mapAttribute key="org.testng.eclipse.ALL_CLASS_METHODS"/>
+    <listAttribute key="org.testng.eclipse.CLASS_TEST_LIST">
+        <listEntry value="Automation.CategorySwitch"/>
+        <listEntry value="Automation.SignupOnly"/>
+        <listEntry value="Perfomance.PerfomanceGermany2025"/>
+        <listEntry value="Automation.RunnerGermany"/>
+        <listEntry value="Automation.VODCategoryswitch"/>
+        <listEntry value="Automation.RunnerLATAM"/>
+        <listEntry value="PracticeExteranl.HandlingMultipleValuesAndLinks"/>
+        <listEntry value="PracticeExteranl.MouseMovement"/>
+        <listEntry value="Automation.ProdRunner"/>
+        <listEntry value="Automation.SigninOnly"/>
+        <listEntry value="PracticeExteranl.JavaScriptAlert"/>
+        <listEntry value="Automation.LiveChannelChange"/>
+        <listEntry value="AndroidTV.AndriodTVMexico"/>
+        <listEntry value="Perfomance.Perfomance2025"/>
+        <listEntry value="PracticeExteranl.HandlingFrames"/>
+        <listEntry value="Automation.LiveToOnDemand"/>
+        <listEntry value="Andriod_Mobile.AndroidMobileMEX"/>
+        <listEntry value="Automation.Reprting"/>
+        <listEntry value="Automation.Search"/>
+        <listEntry value="Email.Reporting"/>
+        <listEntry value="Email.EmailSendingOnSearchScenario"/>
+        <listEntry value="Andriod_Mobile.AndroidMobileGER"/>
+        <listEntry value="Andriod_Mobile.AndroidMoileUS"/>
+        <listEntry value="Automation.Runner"/>
+        <listEntry value="PracticeExteranl.HandlingDropDownWithSelectClass"/>
+        <listEntry value="Perfomance.PerformanveMEX2025"/>
+    </listAttribute>
+    <listAttribute key="org.testng.eclipse.METHOD_TEST_LIST"/>
+    <listAttribute key="org.testng.eclipse.PACKAGE_TEST_LIST"/>
+    <stringAttribute key="org.testng.eclipse.PRE_DEFINED_LISTENERS" value=""/>
+    <intAttribute key="org.testng.eclipse.TYPE" value="1"/>
+</launchConfiguration>

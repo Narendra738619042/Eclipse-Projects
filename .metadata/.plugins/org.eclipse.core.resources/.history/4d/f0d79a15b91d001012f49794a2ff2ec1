@@ -1,0 +1,141 @@
+package com.automationexercise.pages;
+
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.support.FindBy;
+import org.openqa.selenium.support.PageFactory;
+
+public class AuthPage extends HomePage {
+
+    @FindBy(xpath = "//a[contains(@href, 'login')]")
+    private WebElement navigationToAuthPage;
+
+    @FindBy(xpath = "//h2[contains(text(), 'New User Signup!')]")
+    private WebElement newSignUpText;
+
+    @FindBy(name = "name")
+    private WebElement nameField;
+
+    @FindBy(xpath = "(//input[@name='email'])[2]")
+    private WebElement emailField;
+
+    @FindBy(xpath = "//button[contains(text(), 'Signup')]")
+    private WebElement signUpbtn;
+
+    @FindBy(xpath = "//b[contains(text(), 'Enter Account Information')]")
+    private WebElement acntInfo;
+
+    @FindBy(xpath = "//div[@class='radio' and @id='uniform-id_gender1']")
+    private WebElement title;
+
+    @FindBy(xpath = "//input[@id='password']")
+    private WebElement passwordField;
+
+    @FindBy(xpath = "//select[@id='days']")
+    private WebElement selectDay;
+
+    @FindBy(xpath = "//select[@id='months']")
+    private WebElement selectMonth;
+
+    @FindBy(xpath = "//select[@id='years']")
+    private WebElement selectYear;
+
+    @FindBy(xpath = "//label[contains(text(), 'Sign up for our newsletter!')]")
+    private WebElement newsLetter;
+
+    @FindBy(xpath = "//label[contains(text(), 'Receive special offers from our partners!')]")
+    private WebElement partnerOffers;
+
+    @FindBy(xpath = "//input[@id='first_name']")
+    private WebElement firstName;
+
+    @FindBy(xpath = "//input[@id='last_name']")
+    private WebElement lastName;
+
+    @FindBy(xpath = "//input[@id='company']")
+    private WebElement company;
+
+    @FindBy(id = "address1")
+    private WebElement address;
+
+    @FindBy(id = "country")
+    private WebElement country;
+
+    @FindBy(id = "state")
+    private WebElement state;
+
+    @FindBy(id = "city")
+    private WebElement city;
+
+    @FindBy(id = "zipcode")
+    private WebElement zipcode;
+
+    @FindBy(id = "mobile_number")
+    private WebElement mobileNumber;
+
+    @FindBy(xpath = "//button[contains(text(), 'Create Account')]")
+    private WebElement createAccountbtn;
+
+    @FindBy(xpath = "//b[contains(text(), 'Account Created!')]")
+    private WebElement acntCreate;
+
+    @FindBy(xpath = "//a[contains(text(), 'Continue')]")
+    private WebElement contiuneBtn;
+
+    @FindBy(xpath = "//a[contains(text(), 'Logged in as')]")
+    private WebElement loggedUsername;
+
+    @FindBy(xpath = "//a[contains(text(), 'Delete Account')]")
+    private WebElement delActBtn;
+
+    @FindBy(xpath = "//b[contains(text(), 'Account Deleted!')]")
+    private WebElement acntDel;
+
+    public AuthPage(WebDriver driver) {
+        super(driver);
+        PageFactory.initElements(driver, this);
+    }
+
+    public void registration() {
+        elementControl.clickElement(navigationToAuthPage);// step 4
+        elementControl.isDisplayed(newSignUpText);// step 5
+        elementControl.setText(nameField, "Sai Kiran"); //step 6
+        elementControl.setText(emailField, "amaragannisaikiran99@gmail.com"); //step 6
+        elementControl.clickElement(signUpbtn); //step 7
+        elementControl.isDisplayed(acntInfo); //step 8
+        // step 9
+        elementControl.clickElement(title);
+        elementControl.setText(passwordField, "12345678");
+        elementControl.selectViaVisibleText(selectDay, "10");
+        elementControl.selectViaVisibleText(selectMonth, "May");
+        elementControl.selectViaVisibleText(selectYear, "1999");
+        //step 10
+        elementControl.clickElement(newsLetter);
+        //step 11
+        elementControl.clickElement(partnerOffers);
+        //step 12
+        elementControl.setText(firstName, "Sai Kiran");
+        elementControl.setText(lastName, "Amaragani");
+        elementControl.setText(company, "LTIM");
+        elementControl.setText(address, "Suraram X Road");
+        elementControl.selectViaVisibleText(country, "India");
+        elementControl.setText(state, "Telangana");
+        elementControl.setText(city, "Hyderabad");
+        elementControl.setText(zipcode, "500055");
+        elementControl.setText(mobileNumber, "9959823792");
+        //step 13
+        elementControl.clickElement(createAccountbtn);
+        //step 14
+        elementControl.isDisplayed(acntCreate);
+        //step 15
+        elementControl.clickElement(contiuneBtn);
+        //step 16
+        elementControl.isDisplayed(loggedUsername);
+        //step 17
+        elementControl.clickElement(delActBtn);
+        //step 18
+        elementControl.isDisplayed(acntDel);
+        elementControl.clickElement(contiuneBtn);
+    }
+
+}

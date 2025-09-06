@@ -1,0 +1,26 @@
+package SeleniumPractice;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.chrome.ChromeDriver;
+import org.openqa.selenium.edge.EdgeDriver;
+import org.openqa.selenium.firefox.FirefoxDriver;
+
+public class BrowserLaunch {
+
+	public static void main(String[] args) {
+
+		//ChromeDriver driver= new ChromeDriver();
+		EdgeDriver driver = new EdgeDriver();
+		//FirefoxDriver driver = new FirefoxDriver();
+		
+		
+		driver.get("https://opensource-demo.orangehrmlive.com/web/index.php/auth/login");
+		driver.manage().window().maximize();
+		driver.findElement(By.id("//input[@name=\"username\"]")).sendKeys("Admin");
+		driver.findElement(By.xpath("//input[@name=\"password\"]")).sendKeys("admin123");
+		driver.findElement(By.xpath("//button[@type=\"submit\"]")).click();
+		
+		driver.quit();
+	}
+
+}

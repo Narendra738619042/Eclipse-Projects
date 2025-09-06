@@ -1,0 +1,22 @@
+package day7;
+import java.util.Scanner;
+
+
+public class TakingInputFromKeyboard {
+
+	public static void main(String[] args) {
+		
+		Scanner sc=new Scanner(System.in);
+		
+		//Given number are....
+		System.out.println("Enter the Number: ");
+		int num=sc.nextInt();
+		System.out.println("Given Number is: " + num);
+		
+		//Given Decimal numbers
+		System.out.println("Enter the Decimal Number: ");
+		double decimal=sc.nextFloat();
+		System.out.println();
+		
+	}
+}

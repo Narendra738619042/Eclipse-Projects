@@ -1,0 +1,12 @@
+package day7;
+
+public class SortingElementInArray {
+	
+	//sorting an array
+	int a[]= {100,200,300,400,500,600};
+	private void syso() {
+		// TODO Auto-generated method stub
+
+	}
+
+}

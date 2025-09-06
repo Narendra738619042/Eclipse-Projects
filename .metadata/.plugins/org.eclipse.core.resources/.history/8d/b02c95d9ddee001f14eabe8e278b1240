@@ -1,0 +1,28 @@
+package Practice;
+
+public class FindingDuplicatesAnArray {
+	public static void main(String[] args) {
+		int a[]= {2,3,4,5,6,2,3,4};
+		int num=3;
+		int count=0;
+		for(int i=0;i<a.length;i++) {
+			if(a[i]==num) {
+			count++;
+			}
+		}
+		System.out.println("Arrays length is: " + a.length);
+		System.out.println("Duplicate number of An array is: "  + count);
+		
+		
+		//practice -2:
+		
+		int b[]= {366,837,393,923,023,023,638};
+		int number=023;
+		int count1=0;
+		for(int i=0;i<b.length;i++) {
+			if(b[i]==number) {
+				count++;			}
+		}
+		System.out.println("Duplicates number in array is:");
+	}
+}

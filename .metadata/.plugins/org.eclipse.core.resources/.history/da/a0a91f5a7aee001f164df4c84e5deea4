@@ -1,0 +1,83 @@
+package Automation;
+
+import java.io.File;
+import java.net.MalformedURLException;
+import java.net.URI;
+import java.net.URISyntaxException;
+import java.time.Duration;
+import java.time.LocalDateTime;
+import java.time.format.DateTimeFormatter;
+import java.util.List;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.support.ui.ExpectedConditions;
+import org.openqa.selenium.support.ui.WebDriverWait;
+import org.testng.annotations.AfterClass;
+import org.testng.annotations.BeforeClass;
+import org.testng.annotations.Test;
+
+import io.appium.java_client.AppiumBy;
+import io.appium.java_client.android.AndroidDriver;
+import io.appium.java_client.android.AndroidStartScreenRecordingOptions;
+import io.appium.java_client.android.options.UiAutomator2Options;
+import io.appium.java_client.service.local.AppiumDriverLocalService;
+import io.appium.java_client.service.local.AppiumServiceBuilder;
+
+public class TestAndroidEmulator {
+	public AppiumDriverLocalService appiumServiceBuilder;
+	UiAutomator2Options options = new UiAutomator2Options();
+
+	@BeforeClass
+	public void AppLaunch() {
+//		appiumServiceBuilder = new AppiumServiceBuilder().withAppiumJS(new File("C:\\Users\\61087990\\AppData\\Roaming\\npm\\node_modules\\appium\\build\\lib\\main.js"))
+//				.withIPAddress("127.0.0.1").usingPort(4723).build();
+//		appiumServiceBuilder.start();
+		options.setDeviceName("NarendraEmulator");
+		options.setApp(
+				"C:\\Users\\61087990\\eclipse-workspace\\Pluto\\src\\test\\java\\Resources\\gha-app-mobile-googleRelease-RC-5.52.0-bfa1a2ef65.apk");
+		// options.setAppPackage("com.sec.android.app.launcher");
+		options.setAppActivity("tv.pluto.android.EntryPoint");
+		// options.autoGrantPermissions();
+	}
+
+	@Test
+	public void LiveTvCategoryChange() throws MalformedURLException, URISyntaxException, InterruptedException {
+		AndroidDriver driver = new AndroidDriver(new URI("http://127.0.0.1:4723").toURL(), options);
+		WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(30));
+		// driver.findElement(AppiumBy.xpath("//android.widget.TextView[@content-desc=\"Pluto
+		// TV\"]")).click();
+		wait.until(ExpectedConditions.presenceOfElementLocated(AppiumBy.xpath(
+				"//androidx.compose.ui.platform.ComposeView/android.view.View/android.view.View[2]/android.view.View[2]")));
+		driver.findElement(AppiumBy.xpath(
+				"//androidx.compose.ui.platform.ComposeView/android.view.View/android.view.View[2]/android.view.View[2]"))
+				.click();
+//		wait.until(ExpectedConditions.presenceOfElementLocated(AppiumBy.xpath(
+//				"(//android.widget.ImageView[@resource-id=\"tv.pluto.android:id/navigation_bar_item_icon_view\"])[3]")));
+//		driver.startRecordingScreen(new AndroidStartScreenRecordingOptions().withTimeLimit(Duration.ofMinutes(5)));
+//		long startTime = System.currentTimeMillis();
+//		driver.findElement(AppiumBy.xpath("//android.widget.Button[@content-desc=\"Movies\"]")).click();
+//		wait.until(ExpectedConditions.presenceOfAllElementsLocatedBy(AppiumBy.xpath(
+//				"(//android.view.View[@resource-id=\"tv.pluto.android:id/feature_mobileguide_v2_episode_background_shape\"])")));
+//		long endTime = System.currentTimeMillis();
+//		String base64String = driver.stopRecordingScreen();
+//		DateTimeFormatter dateTimeFormat = DateTimeFormatter.ofPattern("ddMMyyyy_HHmmss");
+//		LocalDateTime now = LocalDateTime.now();
+//		String fileName = "Recorded_video" + dateTimeFormat.format(now) + ".mp4";
+//		byte[] data = java.util.Base64.getDecoder().decode(base64String);
+//		try (java.io.FileOutputStream stream = new java.io.FileOutputStream("C:\\Users\\Test\\Videos\\" + fileName)) {
+//			stream.write(data);
+//		} catch (java.io.IOException e) {
+//			e.printStackTrace();
+//		}
+//		long duration = endTime - startTime;
+//		// System.out.println("TimeTaken for moving from live TV to On demand is
+//		// "+duration+" milliseconds");
+//		// driver.quit();
+	}
+
+//	@AfterClass
+//	public void serverOff() {
+//		appiumServiceBuilder.stop();
+//	}
+}
